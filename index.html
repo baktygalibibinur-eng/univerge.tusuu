@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Колледжден университетке</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ===== ОРТАҚ ===== */
+:root {
+    --bg: #f5f5f2;
+    --black: #191919;
+    --gray: #777;
+    --line: #d8d8d2;
+    --white: #fff;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+
+.page-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 26px;
+    padding: 20px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+.page-nav a { color: #64748b; text-decoration: none; }
+.page-nav a:hover, .page-nav a.active { color: #142b49; }
+.page-nav a.active { font-weight: 800; }
+
+/* ===== БАСТЫ БЕТ ===== */
+#page-home * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+#page-home {
+    font-family: 'Manrope', sans-serif;
+    background: var(--bg);
+    color: var(--black);
+    line-height: 1.7;
+}
+
+#page-home a { color: inherit; text-decoration: none; }
+
+#page-home .header {
+    min-height: 82px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#page-home .logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+#page-home .logo span { color: #999; }
+
+#page-home nav {
+    display: flex;
+    gap: 25px;
+}
+
+#page-home nav a {
+    font-size: 12px;
+    color: #555;
+    transition: .2s;
+}
+
+#page-home nav a:hover { color: #000; }
+
+#page-home .black-btn {
+    display: inline-block;
+    background: var(--black);
+    color: white;
+    padding: 13px 23px;
+    font-size: 12px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+#page-home .black-btn:hover {
+    background: #555;
+}
+
+#page-home .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 570px;
+    padding: 65px 7%;
+    gap: 55px;
+    align-items: center;
+}
+
+#page-home .hero-text { padding: 25px 0; }
+
+#page-home .eyebrow {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #888;
+}
+
+#page-home .hero h1 {
+    font-size: clamp(44px, 5.5vw, 75px);
+    line-height: 1.08;
+    letter-spacing: -4px;
+    margin: 25px 0;
+    font-weight: 800;
+}
+
+#page-home .hero-text > p {
+    color: #666;
+    max-width: 460px;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+#page-home .hero-image {
+    height: 420px;
+    position: relative;
+}
+
+#page-home .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(35%);
+}
+
+#page-home .image-caption {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: var(--black);
+    color: white;
+    padding: 12px 18px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+#page-home .hero-note {
+    font-size: 10px;
+    color: #888;
+    margin-top: 65px;
+    letter-spacing: 1px;
+}
+
+#page-home .intro {
+    padding: 90px 15%;
+    background: #eaeae5;
+    text-align: center;
+}
+
+#page-home .intro h2, #page-home .section-heading h2, #page-home .grant-title h2, #page-home .resource-heading h2, #page-home .contact-section h2 {
+    font-size: clamp(34px, 4vw, 52px);
+    letter-spacing: -2px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+#page-home .intro p {
+    max-width: 600px;
+    margin: auto;
+    color: #666;
+    font-size: 14px;
+}
+
+#page-home .section {
+    padding: 100px 9%;
+}
+
+#page-home .section-heading { margin-bottom: 50px; }
+
+#page-home .unt-layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+#page-home .unt-photo { height: 430px; }
+
+#page-home .unt-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(35%);
+}
+
+#page-home .info-row {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    gap: 20px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+#page-home .info-row > span {
+    font-size: 13px;
+    color: #999;
+}
+
+#page-home .info-row h3 { font-size: 19px; }
+
+#page-home .info-row p {
+    color: #777;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+#page-home .info-row a {
+    font-size: 12px;
+    font-weight: 800;
+    display: inline-block;
+    margin-top: 8px;
+    border-bottom: 1px solid #999;
+}
+
+#page-home .grant-section {
+    background: #1b1b1b;
+    color: white;
+    padding: 90px 9%;
+}
+
+#page-home .grant-title { max-width: 600px; }
+
+#page-home .grant-title p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+#page-home .grant-title .eyebrow { color: #aaa; }
+
+#page-home .timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin: 75px 0 40px;
+}
+
+#page-home .timeline-item {
+    border-top: 1px solid #777;
+    padding-top: 20px;
+}
+
+#page-home .timeline-item > span {
+    color: #999;
+    font-size: 13px;
+}
+
+#page-home .timeline-item h3 {
+    font-size: 17px;
+    margin: 18px 0 8px;
+}
+
+#page-home .timeline-item p {
+    color: #aaa;
+    font-size: 12px;
+}
+
+#page-home .light-link {
+    display: inline-block;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #aaa;
+    font-size: 13px;
+}
+
+#page-home .university-list {
+    border-top: 1px solid var(--line);
+}
+
+#page-home .university-item {
+    display: grid;
+    grid-template-columns: 190px 1fr 40px;
+    gap: 35px;
+    align-items: center;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+    transition: .3s;
+}
+
+#page-home .university-item:hover {
+    padding-left: 15px;
+    background: #ecece7;
+}
+
+#page-home .university-item img {
+    width: 190px;
+    height: 125px;
+    object-fit: cover;
+    filter: grayscale(45%);
+}
+
+#page-home .university-item div > span {
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+#page-home .university-item h3 {
+    font-size: 22px;
+    margin: 5px 0;
+}
+
+#page-home .university-item p {
+    font-size: 13px;
+    color: #777;
+}
+
+#page-home .arrow {
+    font-size: 25px;
+}
+
+#page-home .resources-section {
+    padding: 90px 9%;
+    background: #eaeae5;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 70px;
+}
+
+#page-home .resource-list a {
+    display: grid;
+    grid-template-columns: 40px 1fr 30px;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #ccc;
+    gap: 15px;
+}
+
+#page-home .resource-list a span {
+    color: #888;
+    font-size: 12px;
+}
+
+#page-home .resource-list strong {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#page-home .resource-list a:hover strong { text-decoration: underline; }
+
+#page-home .contact-section p {
+    color: #777;
+    font-size: 14px;
+}
+
+#page-home .contact-section {
+    padding: 85px 9%;
+    background: #eaeae5;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+}
+
+#page-home .contact-section form {
+    display: grid;
+    gap: 14px;
+}
+
+#page-home .contact-section input, #page-home .contact-section textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #bbb;
+    padding: 15px 5px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+#page-home .contact-section textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#page-home .contact-section form button { justify-self: start; }
+
+#page-home footer {
+    background: #191919;
+    color: white;
+    padding: 45px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+#page-home footer p, #page-home footer > span {
+    color: #aaa;
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media(max-width: 850px) {
+    #page-home .header { flex-wrap: wrap; padding: 18px 5%; gap: 15px; }
+    #page-home nav { order: 3; width: 100%; flex-wrap: wrap; gap: 15px; }
+    #page-home .hero { grid-template-columns: 1fr; padding: 45px 6%; }
+    #page-home .hero-image { height: 350px; }
+    #page-home .unt-layout, #page-home .resources-section, #page-home .contact-section { grid-template-columns: 1fr; gap: 35px; }
+    #page-home .timeline { grid-template-columns: repeat(2, 1fr); }
+    #page-home .section { padding: 70px 6%; }
+}
+
+@media(max-width: 520px) {
+    #page-home .hero h1 { font-size: 46px; letter-spacing: -3px; }
+    #page-home .hero-image { height: 270px; }
+    #page-home .intro { padding: 65px 7%; }
+    #page-home .timeline { grid-template-columns: 1fr 1fr; gap: 20px; }
+    #page-home .university-item { grid-template-columns: 95px 1fr 20px; gap: 12px; }
+    #page-home .university-item img { width: 95px; height: 100px; }
+    #page-home .university-item h3 { font-size: 15px; }
+    #page-home .university-item p { font-size: 11px; }
+    #page-home footer { flex-direction: column; align-items: flex-start; }
+}
+
+/* ===== УНИВЕРСИТЕТТЕР ===== */
+#page-univer .uni-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 24px;
+  font-family: 'Manrope', sans-serif;
+  color: #172b46;
+}
+
+#page-univer .uni-hero {
+  background: linear-gradient(120deg,#142b49,#285d86);
+  padding: 65px 55px;
+  border-radius: 22px;
+  color: white;
+  margin-bottom: 55px;
+}
+
+#page-univer .uni-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #a9d8ff;
+  font-weight: bold;
+}
+
+#page-univer .uni-hero h1 {
+  font-size: 48px;
+  margin: 20px 0 12px;
+}
+
+#page-univer .uni-hero h2 {
+  font-size: 23px;
+  font-weight: 500;
+}
+
+#page-univer .uni-hero p {
+  max-width: 650px;
+  line-height: 1.8;
+  color: #d8e7f5;
+  font-size: 16px;
+}
+
+#page-univer .uni-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+#page-univer .uni-heading h2 {
+  font-size: 27px;
+}
+
+#page-univer .uni-heading span {
+  background: #eaf3fa;
+  padding: 9px 16px;
+  border-radius: 30px;
+  color: #285d86;
+  font-size: 13px;
+}
+
+#page-univer .uni-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+#page-univer .uni-card {
+  border: 1px solid #e5eaf0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+  transition: .3s;
+}
+
+#page-univer .uni-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(20,43,73,.12);
+}
+
+#page-univer .uni-card img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  display: block;
+}
+
+#page-univer .uni-info {
+  padding: 23px;
+}
+
+#page-univer .uni-city {
+  color: #4782ad;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
+
+#page-univer .uni-info h3 {
+  font-size: 19px;
+  line-height: 1.4;
+  min-height: 54px;
+  margin: 13px 0;
+}
+
+#page-univer .uni-info p {
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 70px;
+}
+
+#page-univer .uni-info a {
+  display: inline-block;
+  color: #246493;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+#page-univer .uni-info a:hover {
+  color: #102c4b;
+}
+
+#page-univer .uni-footer {
+  background: #edf4f9;
+  border-radius: 18px;
+  text-align: center;
+  padding: 45px 25px;
+  margin-top: 55px;
+}
+
+#page-univer .uni-footer h2 {
+  font-size: 27px;
+}
+
+#page-univer .uni-footer p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+@media(max-width:900px) {
+  #page-univer .uni-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px) {
+  #page-univer .uni-section {
+    padding: 25px 15px;
+  }
+
+  #page-univer .uni-hero {
+    padding: 40px 25px;
+  }
+
+  #page-univer .uni-hero h1 {
+    font-size: 35px;
+  }
+
+  #page-univer .uni-hero h2 {
+    font-size: 19px;
+  }
+
+  #page-univer .uni-heading h2 {
+    font-size: 21px;
+  }
+
+  #page-univer .uni-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #page-univer .uni-card img {
+    height: 220px;
+  }
+}
+
+/* ===== МАМАНДЫҚТАР ===== */
+#it-specialties, #it-specialties * {
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif !important;
+}
+
+#it-specialties {
+  background: #f5f8fc;
+  padding: 65px 20px;
+  color: #172b4d;
+}
+
+#it-specialties .container {
+  max-width: 1120px;
+  margin: auto;
+}
+
+#it-specialties .intro {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+#it-specialties .tag {
+  display: inline-block;
+  background: #e5efff;
+  color: #2563eb;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 17px;
+}
+
+#it-specialties h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.2;
+  margin: 0 0 15px;
+  font-weight: 800;
+  color: #142747;
+}
+
+#it-specialties .intro p {
+  max-width: 680px;
+  margin: auto;
+  color: #687891;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+#it-specialties .university {
+  background: #fff;
+  border: 1px solid #e6edf5;
+  border-radius: 18px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  transition: .25s;
+}
+
+#it-specialties .university[open] {
+  border-color: #b9d0f5;
+  box-shadow: 0 12px 35px rgba(31, 75, 130, .07);
+}
+
+#it-specialties summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 23px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+#it-specialties summary::-webkit-details-marker {
+  display: none;
+}
+
+#it-specialties .uni-name {
+  font-size: 17px;
+  font-weight: 800;
+  color: #18345d;
+}
+
+#it-specialties .uni-city {
+  display: block;
+  color: #8492a8;
+  font-size: 12px;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+#it-specialties .arrow {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #edf4ff;
+  color: #2563eb;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  transition: .25s;
+}
+
+#it-specialties details[open] .arrow {
+  transform: rotate(180deg);
+  background: #2563eb;
+  color: white;
+}
+
+#it-specialties .programs {
+  padding: 0 26px 25px;
+  border-top: 1px solid #edf1f6;
+}
+
+#it-specialties .programs p {
+  color: #7b8ba2;
+  font-size: 13px;
+  margin: 20px 0 14px;
+}
+
+#it-specialties .program-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+#it-specialties .program {
+  padding: 13px 15px;
+  background: #f5f8fd;
+  border-radius: 10px;
+  color: #334967;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#it-specialties .program::before {
+  content: "↗";
+  color: #3978db;
+  font-weight: 800;
+  margin-right: 8px;
+}
+
+#it-specialties .uni-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+#it-specialties .uni-link:hover {
+  text-decoration: underline;
+}
+
+#it-specialties .note {
+  margin-top: 28px;
+  padding: 18px 20px;
+  background: #eaf1fb;
+  border-radius: 12px;
+  color: #61738e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media(max-width:650px) {
+  #it-specialties {
+    padding: 45px 14px;
+  }
+
+  #it-specialties summary {
+    padding: 19px 17px;
+  }
+
+  #it-specialties .uni-name {
+    font-size: 14px;
+  }
+
+  #it-specialties .programs {
+    padding: 0 17px 20px;
+  }
+
+  #it-specialties .program-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== ҚАБЫЛДАУ КОМИССИЯСЫ ===== */
+.admission-page,
+.admission-page * {
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif !important;
+}
+
+.admission-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 45px 24px;
+  color: #172b46;
+}
+
+.admission-header {
+  background: linear-gradient(120deg, #142b49, #285d86);
+  padding: 42px 38px;
+  border-radius: 16px;
+  color: #fff;
+  margin-bottom: 28px;
+}
+
+.admission-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #c5d9e9;
+}
+
+.admission-header h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 13px 0 8px;
+  color: #fff;
+}
+
+.admission-header p {
+  font-size: 15px;
+  color: #e0eaf2;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.admission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.admission-card {
+  display: flex;
+  gap: 18px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e6ebf0;
+  border-radius: 13px;
+  transition: 0.25s ease;
+}
+
+.admission-card:hover {
+  border-color: #b9ccdc;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(20, 43, 73, 0.06);
+}
+
+.admission-icon {
+  min-width: 48px;
+  height: 48px;
+  border-radius: 11px;
+  background: #edf4fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.admission-content h3 {
+  font-size: 17px;
+  font-weight: 800;
+  margin: 3px 0 10px;
+  color: #172b46;
+}
+
+.admission-content p,
+.admission-content li {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #64748b;
+}
+
+.admission-content p {
+  margin: 0 0 10px;
+}
+
+.admission-content ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.admission-content li {
+  padding: 2px 0;
+}
+
+.admission-footer {
+  margin-top: 22px;
+  padding: 22px 25px;
+  background: #edf4f9;
+  border-radius: 12px;
+}
+
+.admission-footer strong {
+  font-size: 15px;
+  color: #245579;
+}
+
+.admission-footer p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #52677b;
+  margin: 7px 0 0;
+}
+
+@media (max-width: 750px) {
+  .admission-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .admission-page {
+    padding: 25px 15px;
+  }
+
+  .admission-header {
+    padding: 30px 23px;
+  }
+
+  .admission-header h2 {
+    font-size: 25px;
+  }
+
+  .admission-card {
+    padding: 20px 16px;
+    gap: 13px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Ішкі беттердің мәзірі -->
+<nav class="page-nav" id="pageNav" hidden>
+    <a href="#home">← Басты бет</a>
+    <a href="#univer">Университеттер</a>
+    <a href="#mamandyk">Мамандықтар</a>
+    <a href="#kabyldau">Қабылдау комиссиясы</a>
+</nav>
+
+<!-- ==================== БАСТЫ БЕТ ==================== -->
+<div id="page-home">
+<header class="header">
+    <a href="#home" class="logo">KУ<span>.</span></a>
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#unt">ҰБТ</a>
+        <a href="#grant">Грант</a>
+        <a href="#universities">Университеттер</a>
+        <a href="#resources">Ресурстар</a>
+    </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <span class="eyebrow">БІЛІМ • МҮМКІНДІК • БОЛАШАҚ</span>
+        <h1>Колледжден<br>университетке.</h1>
+        <p>Жоғары білімге бастар жолыңды бүгіннен баста.
+        ҰБТ, мемлекеттік грант және университетке түсу
+        туралы қажетті ақпарат бір жерде.</p>
+        <a href="#unt" class="black-btn">Бастау <span>↗</span></a>
+        
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200"
+             alt="Университет ғимараты">
+    </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+    <span class="eyebrow">БІЗДІҢ МАҚСАТЫМЫЗ</span>
+    <h2>Келесі қадамыңды<br>сенімді жаса.</h2>
+    <p>Колледжді аяқтау — білім жолының соңы емес.
+    Бұл жоғары оқу орнында білім алуға және жаңа
+    мүмкіндіктерге жол ашатын маңызды кезең.</p>
+</section>
+
+<!-- UNT -->
+<section class="section" id="unt">
+    <div class="section-heading">
+        <span class="eyebrow">01 / ҰЛТТЫҚ БІРЫҢҒАЙ ТЕСТІЛЕУ</span>
+        <h2>ҰБТ туралы<br>білу қажет.</h2>
+    </div>
+
+    <div class="unt-layout">
+        <div class="unt-photo">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900"
+                 alt="Студенттің емтиханға дайындалуы">
+        </div>
+        <div class="info-list">
+            <div class="info-row">
+                <span>01</span>
+                <div><h3>Тіркелу</h3>
+                <p>ҰБТ-ға тіркелу мерзімі мен тәртібін біліңіз.</p>
+                <a href="https://app.testcenter.kz/auth" target="_blank">Тіркелу ↗</a></div>
+            </div>
+            <div class="info-row">
+                <span>02</span>
+                <div><h3>Пәндер</h3>
+                <p>Оқу бағыты мен түсу форматына сәйкес пәндерді анықтаңыз.</p>
+                <a href="https://testcenter.kz/" target="_blank">Пәндер туралы ↗</a></div>
+            </div>
+            <div class="info-row">
+                <span>03</span>
+                <div><h3>Дайындық</h3>
+                <p>Тест тапсырмалары мен дайындық ресурстарын пайдаланыңыз.</p>
+                <a href="#resources">Ресурстарды көру ↗</a></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GRANT -->
+<section class="grant-section" id="grant">
+    <div class="grant-title">
+        <span class="eyebrow">02 / МЕМЛЕКЕТТІК ГРАНТ</span>
+        <h2>Грантқа түсу<br>жолындағы 4 қадам.</h2>
+        <p>Мемлекеттік білім беру гранты конкурсына қатысу
+        үшін қажетті негізгі кезеңдермен танысыңыз.</p>
+    </div>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <span>01</span>
+            <h3>ҰБТ тапсыру</h3>
+            <p>Түсу бағытына сәйкес емтихан тапсыру.</p>
+        </div>
+        <div class="timeline-item">
+            <span>02</span>
+            <h3>Бағыт таңдау</h3>
+            <p>Білім беру бағдарламасын анықтау.</p>
+        </div>
+        <div class="timeline-item">
+            <span>03</span>
+            <h3>Құжат дайындау</h3>
+            <p>Қажетті құжаттарды жинау.</p>
+        </div>
+        <div class="timeline-item">
+            <span>04</span>
+            <h3>Конкурсқа қатысу</h3>
+            <p>Грант конкурсына өтініш беру.</p>
+        </div>
+    </div>
+    <a href="https://egov.kz/" target="_blank" class="light-link">
+        Ресми ақпаратты қарау ↗
+    </a>
+</section>
+
+<!-- UNIVERSITIES -->
+<section class="section" id="universities">
+    <div class="section-heading">
+        <span class="eyebrow">03 / ЖОҒАРЫ ОҚУ ОРЫНДАРЫ</span>
+        <h2>Өз университетіңді<br>таңда.</h2>
+    </div>
+
+    <div class="university-list">
+        <a href="#univer" class="university-item">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=700"
+                 alt="Университет ғимараты">
+            <div><span>01 / ЖОО</span>
+                <h3 style="font-family: 'Manrope', sans-serif;">Университеттер</h3>
+                <p>Қазақстандағы жоғары оқу орындарымен танысу.</p></div>
+            <span class="arrow">↗</span>
+        </a>
+        <a href="#mamandyk" class="university-item">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=700"
+                 alt="Кітапхана">
+            <div><span>02 / БАҒЫТ</span>
+                <h3 style="font-family: 'Manrope', sans-serif;">Мамандықтар</h3>
+                <p>Білім беру бағдарламалары мен оқу бағыттарын зерттеу.</p></div>
+            <span class="arrow">↗</span>
+        </a>
+        <a href="#kabyldau" class="university-item">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=700"
+                 alt="Студенттер">
+            <div><span>03 / ҚАБЫЛДАУ</span>
+                <h3 style="font-family: 'Manrope', sans-serif;">Қабылдау комиссиясы</h3>
+                <p>Құжат тапсыру және қабылдау талаптары туралы ақпарат.</p></div>
+            <span class="arrow">↗</span>
+        </a>
+    </div>
+</section>
+
+<!-- RESOURCES -->
+<section class="resources-section" id="resources">
+    <div class="resource-heading">
+        <span class="eyebrow">04 / ПАЙДАЛЫ СІЛТЕМЕЛЕР</span>
+        <h2>Сенімді ақпарат<br>көздері.</h2>
+    </div>
+
+    <div class="resource-list">
+        <a href="https://testcenter.kz/" target="_blank">
+            <span>01</span><strong>Ұлттық тестілеу орталығы</strong><span>↗</span>
+        </a>
+        <a href="https://egov.kz/" target="_blank">
+            <span>02</span><strong>Электрондық үкімет</strong><span>↗</span>
+        </a>
+        <a href="https://www.gov.kz/memleket/entities/sci?lang=kk" target="_blank">
+            <span>03</span><strong>Ғылым және жоғары білім министрлігі</strong><span>↗</span>
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <a href="#home" class="logo">KУ<span>.</span></a>
+    <p>Колледжден университетке — болашағыңа жаңа қадам.</p>
+</footer>
+</div>
+
+<!-- ==================== УНИВЕРСИТЕТТЕР ==================== -->
+<div id="page-univer" hidden>
+<div class="uni-section">
+  <div class="uni-hero">
+    <span class="uni-label">БІЛІМ ЖӘНЕ БОЛАШАҚ</span>
+    <h1>Университеттер</h1>
+    <h2>Келесі қадамың — жоғары білім!</h2>
+    <p>Колледжден кейін білім алуды жалғастырғың келе ме? Қазақстанның жоғары оқу орындарымен танысып, өз болашағыңа бағыт таңда.</p>
+  </div>
+
+  <div class="uni-heading">
+    <h2>Қазақстан университеттері</h2>
+    <span>6 оқу орны</span>
+  </div>
+
+  <div class="uni-grid">
+
+    <div class="uni-card">
+      <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=700" alt="ҚазҰУ">
+      <div class="uni-info">
+        <span class="uni-city">АЛМАТЫ ҚАЛАСЫ</span>
+        <h3>Әл-Фараби атындағы ҚазҰУ</h3>
+        <p>IT, инженерия, экономика және басқа да білім беру бағыттары.</p>
+        <a href="https://www.kaznu.kz" target="_blank">Толығырақ ↗</a>
+      </div>
+    </div>
+
+    <div class="uni-card">
+      <img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=700" alt="ЕҰУ">
+      <div class="uni-info">
+        <span class="uni-city">АСТАНА ҚАЛАСЫ</span>
+        <h3>Еуразия ұлттық университеті</h3>
+        <p>Ақпараттық технологиялар, инженерия және ғылым бағыттары.</p>
+        <a href="https://enu.kz" target="_blank">Толығырақ ↗</a>
+      </div>
+    </div>
+
+    <div class="uni-card">
+      <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=700" alt="Satbayev University">
+      <div class="uni-info">
+        <span class="uni-city">АЛМАТЫ ҚАЛАСЫ</span>
+        <h3>Satbayev University</h3>
+        <p>Техникалық ғылымдар, IT және инженерлік мамандықтар.</p>
+        <a href="https://satbayev.university" target="_blank">Толығырақ ↗</a>
+      </div>
+    </div>
+
+    <div class="uni-card">
+      <img src="https://images.unsplash.com/photo-1568792923760-d70635a89fdc?w=700" alt="Astana IT University">
+      <div class="uni-info">
+        <span class="uni-city">АСТАНА ҚАЛАСЫ</span>
+        <h3>Astana IT University</h3>
+        <p>Бағдарламалау, киберқауіпсіздік және цифрлық технологиялар.</p>
+        <a href="https://astanait.edu.kz" target="_blank">Толығырақ ↗</a>
+      </div>
+    </div>
+
+    <div class="uni-card">
+      <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700" alt="МУИТ">
+      <div class="uni-info">
+        <span class="uni-city">АЛМАТЫ ҚАЛАСЫ</span>
+        <h3>Халықаралық ақпараттық технологиялар университеті</h3>
+        <p>Бағдарламалау, ақпараттық жүйелер және IT салалары.</p>
+        <a href="https://iitu.edu.kz" target="_blank">Толығырақ ↗</a>
+      </div>
+    </div>
+
+    <div class="uni-card">
+      <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=700" alt="ҚБТУ">
+      <div class="uni-info">
+        <span class="uni-city">АЛМАТЫ ҚАЛАСЫ</span>
+        <h3>Қазақстан-Британ техникалық университеті</h3>
+        <p>IT, инженерия, технология және бизнес бағыттары.</p>
+        <a href="https://kbtu.edu.kz" target="_blank">Толығырақ ↗</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="uni-footer">
+    <h2>Болашағыңды бүгіннен баста!</h2>
+    <p>Өзіңе ұнайтын мамандықты таңдап, жоғары білім алуға алғашқы қадамыңды жаса.</p>
+  </div>
+</div>
+</div>
+
+<!-- ==================== МАМАНДЫҚТАР ==================== -->
+<div id="page-mamandyk" hidden>
+<section id="it-specialties">
+<div class="container">
+
+  <div class="intro">
+    <span class="tag">БІЛІМ ЖӘНЕ БОЛАШАҚ</span>
+    <h1>Университет мамандықтары</h1>
+    <p>
+      Қазақстанның жетекші университеттеріндегі түрлі білім беру
+      бағдарламаларымен танысыңыз. Өзіңізге қызықты бағытты таңдап,
+      болашақ мамандығыңыз туралы ақпарат алыңыз.
+    </p>
+  </div>
+
+  <!-- ҚазҰУ -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Әл-Фараби атындағы Қазақ ұлттық университеті</span>
+        <span class="uni-city">Алматы қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Педагогика және психология</div>
+        <div class="program">Физикалық мәдениет және спорт</div>
+        <div class="program">Биология</div>
+        <div class="program">Биотехнология</div>
+        <div class="program">Химия</div>
+        <div class="program">Физика</div>
+        <div class="program">Математика</div>
+        <div class="program">Тарих</div>
+        <div class="program">Археология және этнология</div>
+        <div class="program">Философия</div>
+        <div class="program">Саясаттану</div>
+        <div class="program">Психология</div>
+        <div class="program">Әлеуметтану</div>
+        <div class="program">Халықаралық қатынастар</div>
+        <div class="program">Аймақтану</div>
+        <div class="program">Құқықтану</div>
+        <div class="program">Халықаралық құқық</div>
+        <div class="program">Экономика</div>
+        <div class="program">Менеджмент</div>
+        <div class="program">Қаржы</div>
+        <div class="program">Есеп және аудит</div>
+        <div class="program">Журналистика</div>
+        <div class="program">Қоғаммен байланыс</div>
+        <div class="program">Филология</div>
+        <div class="program">Аударма ісі</div>
+        <div class="program">Шетел филологиясы</div>
+        <div class="program">Туризм</div>
+        <div class="program">География</div>
+        <div class="program">Экология</div>
+        <div class="program">Гидрология</div>
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Компьютерлік ғылымдар</div>
+        <div class="program">Жасанды интеллект технологиялары</div>
+        <div class="program">Ақпараттық қауіпсіздік жүйелері</div>
+        <div class="program">Математикалық және компьютерлік модельдеу</div>
+        <div class="program">Автоматтандыру және басқару</div>
+        <div class="program">Электр энергетикасы</div>
+        <div class="program">Радиотехника, электроника және телекоммуникациялар</div>
+        <div class="program">Сәулет</div>
+        <div class="program">Геодезия және картография</div>
+        <div class="program">Құрылыс</div>
+        <div class="program">Стандарттау және сертификаттау</div>
+      </div>
+      <a class="uni-link" href="https://www.kaznu.kz" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- ЕҰУ -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Л.Н. Гумилев атындағы Еуразия ұлттық университеті</span>
+        <span class="uni-city">Астана қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Педагогика және психология</div>
+        <div class="program">Мектепке дейінгі оқыту және тәрбиелеу</div>
+        <div class="program">Дене шынықтыру және спорт</div>
+        <div class="program">Математика</div>
+        <div class="program">Физика</div>
+        <div class="program">Информатика</div>
+        <div class="program">География</div>
+        <div class="program">Қазақ тілі мен әдебиеті</div>
+        <div class="program">Орыс тілі мен әдебиеті</div>
+        <div class="program">Шетел тілі: екі шет тілі</div>
+        <div class="program">Әлеуметтік педагогика</div>
+        <div class="program">Графикалық дизайн</div>
+        <div class="program">Сәулеттік дизайн</div>
+        <div class="program">Баспа ісі</div>
+        <div class="program">Медиаөнер</div>
+        <div class="program">Философия</div>
+        <div class="program">Тарих</div>
+        <div class="program">Археология, этнология және антропология</div>
+        <div class="program">Түркітану</div>
+        <div class="program">Шығыстану</div>
+        <div class="program">Аударма ісі</div>
+        <div class="program">Қазақ филологиясы</div>
+        <div class="program">Әлеуметтану</div>
+        <div class="program">Мәдениеттану</div>
+        <div class="program">Саясаттану</div>
+        <div class="program">Халықаралық қатынастар</div>
+        <div class="program">Психология</div>
+        <div class="program">Журналистика</div>
+        <div class="program">Цифрлық медианы басқару</div>
+        <div class="program">Спорт журналистикасы</div>
+        <div class="program">Қоғаммен байланыс</div>
+        <div class="program">Менеджмент</div>
+        <div class="program">Экономика</div>
+        <div class="program">Кәсіпкерлік және бизнес экономикасы</div>
+        <div class="program">Есеп және аудит</div>
+        <div class="program">Мемлекеттік аудит</div>
+        <div class="program">Қаржы</div>
+        <div class="program">Құқықтану</div>
+        <div class="program">Халықаралық құқық</div>
+        <div class="program">Биология</div>
+        <div class="program">Биотехнология</div>
+        <div class="program">Экология және табиғатты пайдалану</div>
+        <div class="program">География</div>
+        <div class="program">Гидрология</div>
+        <div class="program">Қолданбалы химия</div>
+        <div class="program">Ядролық физика</div>
+        <div class="program">Статистика</div>
+        <div class="program">Механика</div>
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Есептеу техникасы және бағдарламалық қамтамасыз ету</div>
+        <div class="program">Жасанды интеллект технологиялары</div>
+        <div class="program">Криптология</div>
+        <div class="program">Электр энергетикасы</div>
+        <div class="program">Автоматтандыру және басқару</div>
+        <div class="program">Көлік техникасы және технологиялары</div>
+        <div class="program">Ғарыштық техника және технологиялар</div>
+        <div class="program">Сәулет</div>
+        <div class="program">Геодезия және картография</div>
+        <div class="program">Қала құрылысын жоспарлау және кадастр</div>
+        <div class="program">Өнеркәсіптік және азаматтық құрылыс</div>
+        <div class="program">Туризм</div>
+        <div class="program">Қонақ үй бизнесі</div>
+        <div class="program">Логистика</div>
+        <div class="program">Әлеуметтік жұмыс</div>
+      </div>
+      <a class="uni-link" href="https://enu.kz" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- Satbayev -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Satbayev University</span>
+        <span class="uni-city">Алматы қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Қолданбалы геология</div>
+        <div class="program">Инженерлік экология</div>
+        <div class="program">Сейсмология</div>
+        <div class="program">Мұнай-газ ісі</div>
+        <div class="program">Тау-кен ісі</div>
+        <div class="program">Геология және пайдалы қазбаларды барлау</div>
+        <div class="program">Металлургия</div>
+        <div class="program">Химиялық технология</div>
+        <div class="program">Негізгі өндіріс технологиясы және жаңа материалдар</div>
+        <div class="program">Газтурбиналық қондырғылар және компрессорлық станциялар</div>
+        <div class="program">Автоматтандыру және басқару</div>
+        <div class="program">Мехатроника және машина жасауды автоматтандыру</div>
+        <div class="program">Геодезия және картография</div>
+        <div class="program">Маркшейдерлік іс</div>
+        <div class="program">Электроника және электротехника</div>
+        <div class="program">BIM жобалау және құрылысты басқару</div>
+        <div class="program">Цифрлық энергетика</div>
+        <div class="program">Ядролық энергетика</div>
+        <div class="program">Машиналар мен жабдықтардың цифрлық мониторингі</div>
+        <div class="program">Дизайн және машина жасау технологиялары</div>
+        <div class="program">Инженерлік механика және модельдеу</div>
+        <div class="program">Биомедициналық инженерия</div>
+        <div class="program">Гидрогеология және инженерлік геология</div>
+        <div class="program">Робототехника және мехатроника</div>
+        <div class="program">Мұнай-газ және кен геофизикасы</div>
+        <div class="program">Энергетика</div>
+        <div class="program">Құрылыс инженериясы</div>
+        <div class="program">Тау-кен инженериясы</div>
+        <div class="program">Көлік инженериясы</div>
+        <div class="program">Телекоммуникация</div>
+        <div class="program">Computer Science</div>
+        <div class="program">Computer Science & AI Engineering</div>
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Математикалық және компьютерлік модельдеу</div>
+        <div class="program">Есептеу механикасы және жасанды интеллект</div>
+        <div class="program">Инновациялық цифрлық өнімдер мен қызметтер</div>
+        <div class="program">Математикалық экономика және деректерді талдау</div>
+        <div class="program">Қаржылық талдау</div>
+        <div class="program">Startup</div>
+      </div>
+      <a class="uni-link" href="https://satbayev.university/kk/entrant-guide" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- Astana IT -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Astana IT University</span>
+        <span class="uni-city">Астана қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Software Engineering</div>
+        <div class="program">Computer Science</div>
+        <div class="program">Big Data Analysis</div>
+        <div class="program">Mathematical and Computational Science</div>
+        <div class="program">Cybersecurity</div>
+        <div class="program">Smart Security Technologies</div>
+        <div class="program">Industrial Internet of Things</div>
+        <div class="program">Electronic Engineering</div>
+        <div class="program">Smart Technologies</div>
+        <div class="program">Digital Technologies in Nuclear Power Engineering</div>
+        <div class="program">IT Management</div>
+        <div class="program">IT Entrepreneurship</div>
+        <div class="program">AI Business</div>
+        <div class="program">Media Technologies</div>
+        <div class="program">Digital Journalism</div>
+        <div class="program">Digital Public Administration</div>
+        <div class="program">Digital Jurisprudence</div>
+      </div>
+      <a class="uni-link" href="https://astanait.edu.kz/en/bachelor" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- IITU -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Халықаралық ақпараттық технологиялар университеті (МУИТ)</span>
+        <span class="uni-city">Алматы қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Бизнес-журналистика, SMM & PR</div>
+        <div class="program">Цифрлық журналистика</div>
+        <div class="program">Халықаралық журналистика және интернет-қауіпсіздік</div>
+        <div class="program">Телерадиожурналистика</div>
+        <div class="program">Электрондық бизнес</div>
+        <div class="program">Инновациялық менеджмент</div>
+        <div class="program">Қаржылық инжиниринг</div>
+        <div class="program">Қаржылық технологиялар</div>
+        <div class="program">Компьютерлік ғылымдар</div>
+        <div class="program">Үлкен деректер аналитикасы</div>
+        <div class="program">Бизнес-талдау</div>
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Есептеу техникасы және бағдарламалық қамтамасыз ету</div>
+        <div class="program">Киберфизикалық жүйелер</div>
+        <div class="program">Деректер туралы ғылым және машиналық оқыту</div>
+        <div class="program">Желілік және жүйелік әкімшілік ету</div>
+        <div class="program">Бағдарламалық инженерия</div>
+        <div class="program">Деректер ғылымы</div>
+        <div class="program">Агроинформатика</div>
+        <div class="program">Иммерсивті технологиялар</div>
+        <div class="program">Бизнестегі ақпараттық технологиялар</div>
+        <div class="program">Жасанды интеллект</div>
+        <div class="program">Математикалық және компьютерлік модельдеу</div>
+        <div class="program">Телекоммуникациялық жүйелер мен желілер</div>
+        <div class="program">Радиотехникалық ақпарат беру жүйелері</div>
+        <div class="program">Мобильді телекоммуникациялық технологиялар</div>
+        <div class="program">Компьютерлік қауіпсіздік</div>
+        <div class="program">Ақпаратты қорғаудың аппараттық құралдары</div>
+        <div class="program">Желілік қауіпсіздік</div>
+      </div>
+      <a class="uni-link" href="https://iitu.edu.kz/kk/applicants/bachelor/" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- KBTU -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Қазақстан-Британ техникалық университеті (ҚБТУ)</span>
+        <span class="uni-city">Алматы қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары мен бағыттары:</p>
+      <div class="program-list">
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Компьютерлік ғылымдар</div>
+        <div class="program">Деректер ғылымы және жасанды интеллект</div>
+        <div class="program">Ойын әзірлеу</div>
+        <div class="program">Ақпараттық технологиялар және цифрлық құқық</div>
+        <div class="program">Компьютерлік ғылымдар және есептеу экономикасы</div>
+        <div class="program">Мұнай-газ ісі</div>
+        <div class="program">Геология және пайдалы қазбаларды барлау</div>
+        <div class="program">Химиялық инженерия</div>
+        <div class="program">Химиялық технология</div>
+        <div class="program">Автоматтандыру және басқару</div>
+        <div class="program">Электр энергетикасы</div>
+        <div class="program">Математикалық және компьютерлік модельдеу</div>
+        <div class="program">Қаржы</div>
+        <div class="program">Экономика</div>
+        <div class="program">Менеджмент</div>
+        <div class="program">Кәсіпкерлік</div>
+        <div class="program">Халықаралық қатынастар</div>
+        <div class="program">Теңіз және көлік логистикасы</div>
+      </div>
+      <a class="uni-link" href="https://kbtu.edu.kz" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+</div>
+</section>
+</div>
+
+<!-- ==================== ҚАБЫЛДАУ КОМИССИЯСЫ ==================== -->
+<div id="page-kabyldau" hidden>
+<section class="admission-page">
+  <div class="admission-header">
+    <span class="admission-label">ТАЛАПКЕРЛЕРГЕ АРНАЛҒАН</span>
+    <h2>Қабылдау комиссиясы</h2>
+    <p>Университетке түсуге қажетті ақпарат пен қабылдау талаптары</p>
+  </div>
+
+  <div class="admission-grid">
+
+    <div class="admission-card">
+      <div class="admission-content">
+        <h3>Қажетті құжаттар</h3>
+        <p>Оқуға түсу үшін талап етілетін негізгі құжаттар тізімі:</p>
+        <ul>
+          <li>Жеке куәлік көшірмесі</li>
+          <li>Білім туралы аттестат немесе диплом</li>
+          <li>ҰБТ сертификаты</li>
+          <li>3×4 фотосурет</li>
+          <li>Медициналық анықтама</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="admission-card">
+      <div class="admission-content">
+        <h3>Қабылдау талаптары</h3>
+        <p>Жоғары оқу орнына түсу кезінде ескерілетін негізгі талаптар:</p>
+        <ul>
+          <li>ҰБТ нәтижесінің болуы</li>
+          <li>Таңдалған мамандыққа сәйкес бейіндік пәндер</li>
+          <li>Белгіленген шекті балды жинау</li>
+          <li>Құжаттарды уақытында тапсыру</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="admission-card">
+      <div class="admission-content">
+        <h3>Құжат қабылдау мерзімі</h3>
+        <p>Құжаттарды қабылдау мерзімі университеттің бекіткен күнтізбесіне сәйкес жүргізіледі.</p>
+        <ul>
+          <li>Қабылдау науқанының басталуы</li>
+          <li>Құжаттарды тіркеу</li>
+          <li>Грант конкурсына қатысу</li>
+          <li>Оқуға қабылдау туралы бұйрық</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="admission-card">
+      <div class="admission-content">
+        <h3>Грант конкурсы</h3>
+        <p>Мемлекеттік білім беру гранты негізінде оқуға түсу мүмкіндіктері:</p>
+        <ul>
+          <li>Грант конкурсына өтініш беру</li>
+          <li>Бейіндік пәндерді таңдау</li>
+          <li>Конкурс нәтижелерін бақылау</li>
+          <li>Грант иегерлерінің тізімімен танысу</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="admission-footer">
+    <strong>Маңызды ақпарат</strong>
+    <p>Қабылдау талаптары, құжаттар тізімі және мерзімдері әр университетте әртүрлі болуы мүмкін. Нақты ақпаратты таңдаған оқу орнының ресми сайтынан тексеріңіз.</p>
+  </div>
+</section>
+</div>
+
+<script>
+// ===== БЕТТЕРДІ АУЫСТЫРУ =====
+// #univer, #mamandyk, #kabyldau - жеке беттер, қалғаны - басты беттің бөлімдері
+const pageTitles = {
+    home: document.title,
+    univer: "Университеттер",
+    mamandyk: "Мамандықтар",
+    kabyldau: "Қабылдау комиссиясы"
+};
+
+let currentPage = "home";
+let homeScroll = null;
+
+function showPage() {
+    const hash = location.hash.slice(1);
+    const page = hash !== "home" && Object.hasOwn(pageTitles, hash) ? hash : "home";
+    const previous = currentPage;
+
+    // Басты бет ішіндегі бөлімге өтуді браузердің өзі жасайды
+    if (page === previous) return;
+
+    if (previous === "home") homeScroll = window.scrollY;
+    currentPage = page;
+
+    for (const name in pageTitles) {
+        document.getElementById("page-" + name).hidden = name !== page;
+    }
+
+    document.getElementById("pageNav").hidden = page === "home";
+    document.querySelectorAll("#pageNav a").forEach(link => {
+        const active = link.hash === "#" + page;
+        link.classList.toggle("active", active);
+        if (active) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+    });
+
+    document.title = pageTitles[page];
+
+    // Браузердің "артқа" батырмасымен қайтса, бұрынғы орнына түседі
+    const top = page === "home" && hash !== "home" ? homeScroll ?? 0 : 0;
+    window.scrollTo({ top, behavior: "instant" });
+}
+
+window.addEventListener("hashchange", showPage);
+showPage();
+</script>
+</body>
+</html>
